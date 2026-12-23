@@ -1,5 +1,7 @@
 # Georgia Lottery Hub (GA HUB)
 
+> **Moved:** This repository is archived. The app is now at https://pptvinstall.github.io/jwood-tools/lotto-tool/ and its source lives in the `jwood-tools` repo under `lotto-tool/`.
+
 A phone-friendly lottery app for Powerball, Mega Millions, Cash4Life and Georgia Fantasy 5. It shows the latest jackpots and draws, and builds "smart pick" numbers from past results. You can add it to your home screen like an app.
 
 Lottery draws are random. Smart picks are for fun and don't raise your odds.
